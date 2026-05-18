@@ -29,17 +29,17 @@ Aplikacija omogućava korisnicima da digitalno prate svoju Panini WC 2026 kolekc
 - **Navigation Compose** — navigacija unutar aplikacije
 
 ## 🏗️ Arhitektura
-app/
-├── data/
-│   ├── local/          # Room baza, DAO, entiteti
-│   ├── repository/     # Repozitorijumi
-│   └── seed/           # Punjenje baze
-├── domain/
-│   ├── model/          # Domain modeli
-│   └── usecase/        # Use case-ovi
-├── presentation/       # UI ekrani i ViewModeli
-├── di/                 # Hilt moduli
-└── util/               # Pomoćne klase
+
+| Folder | Opis |
+|--------|------|
+| `data/local` | Room baza, DAO, entiteti |
+| `data/repository` | Repozitorijumi |
+| `data/seed` | Punjenje baze |
+| `domain/model` | Domain modeli |
+| `domain/usecase` | Use case-ovi |
+| `presentation` | UI ekrani i ViewModeli |
+| `di` | Hilt moduli |
+| `util` | Pomoćne klase |
 
 ## 🔐 Autentifikacija
 

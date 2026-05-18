@@ -29,17 +29,17 @@ This app helps users digitally track their Panini WC 2026 sticker collection, ma
 - **Navigation Compose** — in-app navigation
 
 ## 🏗️ Architecture
-app/
-├── data/
-│   ├── local/          # Room database, DAOs, entities
-│   ├── repository/     # Repositories
-│   └── seed/           # Database seeding
-├── domain/
-│   ├── model/          # Domain models
-│   └── usecase/        # Use cases
-├── presentation/       # UI screens and ViewModels
-├── di/                 # Hilt modules
-└── util/               # Utility classes
+
+| Folder | Description |
+|--------|-------------|
+| `data/local` | Room database, DAOs, entities |
+| `data/repository` | Repositories |
+| `data/seed` | Database seeding |
+| `domain/model` | Domain models |
+| `domain/usecase` | Use cases |
+| `presentation` | UI screens and ViewModels |
+| `di` | Hilt modules |
+| `util` | Utility classes |
 
 ## 🔐 Authentication
 
